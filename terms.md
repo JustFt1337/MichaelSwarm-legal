@@ -7,9 +7,9 @@ title: MichaelSwarm — Terms of Service (draft)
 **Application:** [@MichaelSwarm_game](https://t.me/MichaelSwarm_game)  
 **Operator:** Independent developer known as 6ImToGoodForYou7  
 **Contact:** tochnonesupersecretnayapochta@gmail.com  
-**Revision:** December 10, 2026 · v2.0 draft
+**Revision:** December 11, 2026 · v2.2 draft
 
-Real sales are currently disabled. The payment provisions below describe the proposed service and apply only if sales are lawfully launched after the necessary Roblox permissions, publication of final terms and completion of launch checks. These provisions do not constitute an offer to buy access today.
+Real sales and the referral programme are currently disabled. The payment provisions below describe the proposed service and apply only if sales are lawfully launched after the necessary Roblox permissions, publication of final terms and completion of launch checks. These provisions do not constitute an offer to buy access or participate in an active promotion today. The referral programme requires separate confirmation that its purchase-linked reward is permitted by Roblox and applicable platform rules.
 
 ## 1. Agreement and eligibility
 
@@ -39,6 +39,22 @@ The bot checks the invoice and account, and initiates automatic acceptance of th
 
 If delivery is delayed or unsuccessful, open the order in My Purchases or contact support using /paysupport. Do not pay a second time to resolve a pending purchase. The operator will investigate, provide the purchased access where possible or provide the remedy required by applicable law and platform rules. No particular maximum delivery time is promised by this draft; an appropriate delivery commitment must be disclosed before sales open.
 
+### 3.3 Proposed referral programme — Invite Friends
+
+The programme is voluntary and will operate only if separately activated after the required platform and legal checks. An eligible player with a linked Roblox account and without existing game access may generate a personal invitation link in the bot. Invitations must be shared responsibly; unsolicited bulk messages, misleading promotion and artificial account creation to obtain rewards are prohibited.
+
+**Discount for invited players.** An eligible invited player must explicitly accept a valid invitation before creating their first active order, link their own Roblox account and pass the existing-access checks. The first active referral attribution is linked to the original Telegram and Roblox account pair and cannot be changed while it remains active. Self-referrals through either of those identifiers are not eligible. Unused attribution may expire or be deleted; an unused invitation may then be accepted again before an eligible order is created.
+
+The proposed default discount is 20% of the ordinary Stars price; the actual current percentage, original price and final payable amount will be shown before ordering. The operator may configure a percentage from 1% to 90%. The amount deducted is rounded down to whole Stars, and the final payable price cannot be below one Star. For example, an ordinary price of 50 Stars with a 20% discount results in a price of 40 Stars. At very low prices, rounding may result in no reduction. Changes apply to future invoices; an already issued valid invoice retains its recorded amount and attribution. If the amount changes before an invoice is issued, the user must confirm the new price.
+
+**Free pass for the referrer.** Two distinct eligible purchases attributed to the same original referrer account pair are required. Each purchase must be a genuine confirmed Stars payment by a different Telegram and Roblox account, with access successfully delivered and no disqualifying refund. A registration, account link, join request, test payment, unfulfilled order, free reward or refunded purchase does not count. The bot shows aggregate progress towards two purchases without identifying the buyers.
+
+The eligible referrer may claim one free pass through the programme, subject to the original verified account link, current absence of access, a pending Roblox group application and the absence of another disqualifying order. The reward is not money, Stars, Robux, a transferable credit or a cash-equivalent balance. It cannot be exchanged for cash or transferred to another account. A qualifying reward takes priority over an unpaid, unauthorized invoice for the same account pair; an already authorized payment is not automatically cancelled. A free reward is recorded separately from paid transactions and does not itself generate referral credit.
+
+**Validity, fulfilment and disputes.** Referral registry entries and unused invitation attributions have a retention period of up to 180 days from creation or qualifying renewal, as described in the Privacy Policy. Temporary acceptance before linking lasts up to ten minutes and may need to be repeated after a restart. Recorded qualifying orders remain independent of registry expiry. The bot rechecks eligibility before granting the free pass using the existing Roblox group admission mechanism; delays or uncertain delivery may require support review. A refunded qualifying purchase reduces progress and may prevent delivery of an unfulfilled reward. If a reward has already been delivered, the operator will review the case individually; the bot does not automatically remove Roblox or Telegram membership. No provision limits mandatory refund or other consumer rights.
+
+The operator may investigate suspected abuse, including self-referrals, duplicate identities, fabricated transactions and manipulation of the programme. Affected users may request human review through support. Changes or discontinuation of the programme must be communicated before they take effect, with appropriate protection of existing qualifying purchases, earned rewards and mandatory rights. Before activation the operator must publish the actual promotion period, eligibility and applicable termination and redemption arrangements, and verify that the implementation can honour earned entitlements. No launch date or fixed campaign end date is promised by this draft.
+
 ## 4. Refunds, withdrawal and payment disputes
 
 **No voluntary change-of-mind refunds after access has been delivered.** Once the purchased access has been successfully provided, the operator does not offer discretionary refunds merely because a user changes their mind, stops playing or no longer wishes to use the service.
@@ -57,13 +73,13 @@ Support tickets are intended for legitimate service issues. Do not upload confid
 
 ## 6. Authorization and privacy
 
-Roblox authorization is voluntary and may be revoked through Roblox. The bot provides profile settings, /my_data and /delete_my_data. Information is handled under the [MichaelSwarm Privacy Policy](privacy.md), which describes account links, support records, file references and proposed payment processing. Deletion of bot records does not automatically delete Telegram messages, provider records or backups. Orders requiring completion, reconciliation or lawful accounting may need to be retained. Contact the operator for access, deletion or other privacy requests.
+Roblox authorization is voluntary and may be revoked through Roblox. The bot provides profile settings, /my_data and /delete_my_data. Information is handled under the [MichaelSwarm Privacy Policy](privacy.md), which describes account links, support records, file references, access verification, chat admission and proposed payment and referral processing. Deletion of bot records does not automatically delete Telegram messages, provider records or backups. Orders, recorded referral attribution and rewards requiring completion, entitlement verification, reconciliation or lawful accounting may need to be retained. Contact the operator for access, deletion or other privacy requests.
 
 ## 7. Independent service and Roblox disclaimer
 
 This agreement is between the user and the operator, not Roblox or Telegram. MichaelSwarm and its operator are independent of, and are not affiliated with or endorsed by, Roblox or Telegram. Roblox bears no responsibility for the independent bot and has no duty to maintain or support it. To the extent permitted by applicable law, users agree to release Roblox from claims arising from the independent bot. Nothing in this agreement restricts rights or remedies that cannot lawfully be restricted.
 
-The operator remains responsible for its own services, purchases and legitimate payment disputes. The proposed external sale of Roblox access will not be launched unless permitted by Roblox and applicable platform requirements.
+The operator remains responsible for its own services, purchases and legitimate payment disputes. The proposed external sale of Roblox access and the purchase-linked referral promotion will not be launched unless the specific arrangements are permitted by Roblox and applicable platform requirements.
 
 ## 8. Availability, restrictions and termination
 
@@ -73,4 +89,4 @@ The bot may experience interruptions, changes or discontinuation. Profile inform
 
 Material changes must be communicated before they apply. Changes will not retroactively remove mandatory rights or alter an already concluded purchase contrary to applicable law. For assistance, complaints, payment issues or account requests, use the bot's Help section or contact tochnonesupersecretnayapochta@gmail.com.
 
-**Operator review before final publication:** establish the legally required operator identity, contact and jurisdiction details; define the paid product's duration, delivery and pre-contractual information; implement applicable withdrawal/consent and confirmation steps; verify retention, refund procedures and compliance with Roblox and Telegram requirements. Do not open sales on the basis of this draft alone.
+**Operator review before final publication:** establish the legally required operator identity, contact and jurisdiction details; define the paid product's duration, delivery and pre-contractual information; implement applicable withdrawal/consent and confirmation steps; verify retention, refund procedures and compliance with Roblox and Telegram requirements; confirm promotion eligibility, duration, actual discount, earned-reward protection and the specific permission for purchase-linked referral rewards. Do not open sales on the basis of this draft alone.
