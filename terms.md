@@ -17,7 +17,7 @@ These terms govern use of MichaelSwarm. Users must comply with applicable [Roblo
 
 ## 2. Service
 
-MichaelSwarm provides Roblox account linking through official OAuth, display of supported public account information and a support ticket system. Users may submit text, photos and documents to support and view their own ticket history. Authorized administrators may process applications to join the operator's Roblox group. In-game and macro statistics remain future features.
+MichaelSwarm provides Roblox account linking through official OAuth, display of supported public account information and a support ticket system. Users may submit text, photos and documents to support and view their own ticket history. Authorized administrators may process applications to join the operator's Roblox group. The bot checks membership to recognize existing access and may approve eligible requests to join the access-restricted Telegram chat. A successful account link alone does not establish a purchase or membership. The authorization callback may be routed through the operator's Cloudflare HTTPS endpoint, followed by explicit confirmation in Telegram. In-game and macro statistics remain future features.
 
 Linking an account does not in itself grant game access, accept a group request or create a payment obligation. Users may unlink their account through profile settings; unlinking does not revoke Roblox authorization, remove group membership or transfer an existing purchase to a different account.
 
@@ -73,7 +73,7 @@ Support tickets are intended for legitimate service issues. Do not upload confid
 
 ## 6. Authorization and privacy
 
-Roblox authorization is voluntary and may be revoked through Roblox. The bot provides profile settings, /my_data and /delete_my_data. Information is handled under the [MichaelSwarm Privacy Policy](privacy.md), which describes account links, support records, file references, access verification, chat admission and proposed payment and referral processing. Deletion of bot records does not automatically delete Telegram messages, provider records or backups. Orders, recorded referral attribution and rewards requiring completion, entitlement verification, reconciliation or lawful accounting may need to be retained. Contact the operator for access, deletion or other privacy requests.
+Roblox authorization is voluntary and may be revoked through Roblox. If the registered OAuth application is replaced, new authorizations use the replacement application. Existing account links and orders are not reassigned merely because the application credentials change. Contact support if a previously linked account cannot be verified under the new application. The bot provides profile settings, /my_data and /delete_my_data. Information is handled under the [MichaelSwarm Privacy Policy](privacy.md), which describes account links, support records, file references, access verification, chat admission and proposed payment and referral processing. Deletion of bot records does not automatically delete Telegram messages, provider records or backups. Orders, recorded referral attribution and rewards requiring completion, entitlement verification, reconciliation or lawful accounting may need to be retained. Contact the operator for access, deletion or other privacy requests.
 
 ## 7. Independent service and Roblox disclaimer
 
